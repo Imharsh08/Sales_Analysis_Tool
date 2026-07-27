@@ -248,7 +248,7 @@ def render_dq_banner(results: List[DQCheckResult], score: float, n_quarantine: i
     st.markdown(html, unsafe_allow_html=True)
 
 st.set_page_config(
-    page_title="Mangla Sales Intelligence",
+    page_title="Sales Intelligence",
     layout="wide",
     page_icon="📊",
     initial_sidebar_state="expanded"
@@ -1678,7 +1678,7 @@ def build_user_guide_html():
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mangla Sales Intelligence — User Guide</title>
+<title>Sales Intelligence — User Guide</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Segoe UI', Arial, sans-serif; color: #1E293B;
@@ -1738,7 +1738,7 @@ def build_user_guide_html():
 
 <div class="cover">
   <div class="cover-tag">User Documentation v2.0</div>
-  <div class="cover-title">Mangla Sales Intelligence</div>
+  <div class="cover-title">Sales Intelligence</div>
   <div class="cover-sub">Enterprise Pipeline Dashboard — MD Reference Guide</div>
   <div class="cover-meta">
     <div><strong>Document Version</strong>2.0 — May 2026</div>
@@ -1769,7 +1769,7 @@ def build_user_guide_html():
 
 <h1 id="getting-started">1. Getting Started</h1>
 <h2>Uploading Your Tally CSV</h2>
-<p>Mangla Sales Intelligence reads the <strong>Tally Sales Register</strong> export format. To upload:</p>
+<p>Sales Intelligence reads the <strong>Tally Sales Register</strong> export format. To upload:</p>
 <div class="step"><span class="step-num">1</span><span>Open the sidebar (left panel) and click <strong>Data Upload</strong>.</span></div>
 <div class="step"><span class="step-num">2</span><span>Click <strong>Browse files</strong> and select one or more <code>.csv</code> files. You can upload Unit 1 and Unit 2 together — they are merged automatically.</span></div>
 <div class="step"><span class="step-num">3</span><span>Set <strong>Skip Header Rows = 8</strong> (standard Tally Sales Register export). If your export has a different number of header rows, adjust accordingly.</span></div>
@@ -1970,7 +1970,7 @@ def build_user_guide_html():
 </div>
 
 <footer>
-  Mangla Sales Intelligence v2.0 &nbsp;&bull;&nbsp; Enterprise Pipeline Dashboard
+  Sales Intelligence v2.0 &nbsp;&bull;&nbsp; Enterprise Pipeline Dashboard
   &nbsp;&bull;&nbsp; Built for MD-level decision making
   &nbsp;&bull;&nbsp; Document generated May 2026
 </footer>
@@ -2043,7 +2043,7 @@ if not uploaded_files:
         <div style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;
                     color:#475569;margin-bottom:12px;">PIPELINE NOT INITIALISED</div>
         <div style="font-size:22px;font-weight:800;color:#F1F5F9;margin-bottom:20px;">
-            Mangla Sales Intelligence
+            Sales Intelligence
         </div>
         <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px;">
             <div style="background:#1E293B;border:1px solid #334155;border-radius:10px;padding:16px;">
@@ -2138,7 +2138,7 @@ header_html = (
 
     # Left: branding
     '<div style="padding-right:24px;border-right:1px solid #1E3A5F;">'
-    '<div style="font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#3B6FA0;margin-bottom:4px;">MANGLA SALES INTELLIGENCE</div>'
+    '<div style="font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#3B6FA0;margin-bottom:4px;">Sales Intelligence</div>'
     '<div style="font-size:18px;font-weight:800;color:#F1F5F9;letter-spacing:-0.3px;">Enterprise Pipeline</div>'
     '</div>'
 
@@ -3249,7 +3249,7 @@ with tab10:
         '<div style="font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;'
         'color:#3B6FA0;margin-bottom:8px;">USER DOCUMENTATION v2.0</div>'
         '<div style="font-size:22px;font-weight:800;color:#F1F5F9;margin-bottom:6px;">'
-        'Mangla Sales Intelligence — User Guide</div>'
+        'Sales Intelligence — User Guide</div>'
         '<div style="font-size:13px;color:#64748B;">Enterprise Pipeline Dashboard · MD Reference</div>'
         '</div>',
         unsafe_allow_html=True
@@ -3480,4 +3480,4 @@ Minimum 2–3 months of data recommended for reliable forecasts.
         with st.expander(sec_title, expanded=False):
             st.markdown(sec_body)
 
-st.caption("Mangla Sales Intelligence v2 | Pipeline-grade · Observable · Auditable")
+st.caption("Sales Intelligence v2 | Pipeline-grade · Observable · Auditable")
